@@ -1,0 +1,4 @@
+bin/
+*.class
+.metadata/
+.settings/org.eclipse.jdt.core.prefs.bak
